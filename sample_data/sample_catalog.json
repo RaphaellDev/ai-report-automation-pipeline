@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Clean Architecture: A Craftsman's Guide",
+    "price": "£34.99",
+    "stock": "In stock (12 available)"
+  },
+  {
+    "title": "Automate the Boring Stuff with Python",
+    "price": "£18.50",
+    "stock": "In stock (25 available)"
+  },
+  {
+    "title": "Designing Data-Intensive Applications",
+    "price": "£46.00",
+    "stock": "In stock (7 available)"
+  },
+  {
+    "title": "Python Crash Course",
+    "price": "£19.90",
+    "stock": "Out of stock"
+  },
+  {
+    "title": "Site Reliability Engineering",
+    "price": "£42.50",
+    "stock": "In stock (4 available)"
+  }
+]
